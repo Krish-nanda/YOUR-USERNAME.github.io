@@ -1,0 +1,31 @@
+body{
+margin:0;
+height:100vh;
+background:linear-gradient(135deg,#ff4d6d,#3a0ca3);
+font-family:Segoe UI,sans-serif;
+color:white;
+overflow:hidden;
+}
+.lock-screen,.content{
+position:absolute;top:50%;left:50%;
+transform:translate(-50%,-50%);
+text-align:center;width:90%;
+}
+.hidden{display:none}
+.puzzle span{
+font-size:2rem;padding:15px;margin:5px;
+background:rgba(255,255,255,.25);
+border-radius:10px;display:inline-block;
+}
+.slider{
+margin:30px auto;width:80%;height:50px;
+background:rgba(255,255,255,.2);border-radius:30px;position:relative;
+}
+.slider span{
+position:absolute;left:5px;top:5px;
+width:40px;height:40px;background:#ff006e;
+border-radius:50%;line-height:40px;font-size:1.5rem;
+}
+.gallery img{
+width:80px;border-radius:15px;margin:5px;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memories</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ff4d6d">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="song.mp3" loop></audio>
+
+<div class="lock-screen" id="lockScreen">
+  <h1>Unlock My Heart</h1>
+  <div class="puzzle">
+    <span draggable="true">E</span>
+    <span draggable="true">V</span>
+    <span draggable="true">L</span>
+    <span draggable="true">O</span>
+  </div>
+  <div class="slider" id="slider"><span>→</span></div>
+</div>
+
+<div class="content hidden" id="content">
+  <h2 class="name">Siddhi</h2>
+  <div class="gallery">
+    <img src="her1.jpg"><img src="her2.jpg"><img src="her3.jpg"><img src="her4.jpg">
+  </div>
+  <p id="letter"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
